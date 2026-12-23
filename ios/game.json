@@ -1,0 +1,29 @@
+{
+  "background": "#1b1a17",
+  "darkBackground": true,
+  "audio": "ambient",
+  "edgeToEdge": true,
+  "keepAwake": false,
+  "enlargeOnPad": true,
+  "store": {
+    "bridge": "AndroidBilling",
+    "pageProduct": "full_unlock",
+    "productID": "com.taugustincst.mended.full_unlock"
+  },
+  "web": {
+    "root": ".",
+    "include": [
+      "index.html",
+      "manifest.webmanifest",
+      "privacy.html",
+      "*.css",
+      "css/**",
+      "js/**",
+      "icons/**",
+      "fonts/**",
+      "img/**",
+      "audio/**",
+      "sound/**"
+    ]
+  }
+}
